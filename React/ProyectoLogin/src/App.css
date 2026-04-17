@@ -1,0 +1,67 @@
+/* Reset y fuente */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+/* LOGIN */
+.login-page {
+  height: 100vh;
+  display: flex; justify-content: center; align-items: center;
+  background: linear-gradient(120deg, #646cff, #8f94fb);
+}
+.login-card {
+  background: white;
+  padding: 55px 40px 40px 40px;
+  border-radius: 14px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center; position: relative;
+}
+.logo-login { position: absolute; top: 15px; right: 15px; width: 45px; }
+.login-card h2 { margin-bottom: 20px; margin-top: -10px; }
+.login-card input, .login-card select {
+  width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 8px;
+  border: 1px solid #dcdcdc; font-size: 15px; background-color: #fafafa; transition: 0.2s;
+}
+.login-card input:focus, .login-card select:focus {
+  outline: none; border: 1px solid #646cff; background-color: white;
+  box-shadow: 0 0 0 3px rgba(100,108,255,0.15);
+}
+.login-card button {
+  width: 100%; padding: 12px; background: #646cff; color: white; border: none;
+  border-radius: 8px; font-size: 16px; cursor: pointer; transition: 0.2s;
+}
+.login-card button:hover { background: #535bf2; }
+.login-card button:disabled { background: #b8b8b8; cursor: not-allowed; }
+.error { color: red; margin-top: 15px; }
+
+/* DASHBOARD */
+.dashboard { min-height: 100vh; background: #f4f6fb; padding-bottom: 30px; }
+
+/* HEADER */
+.header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 30px; background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.header-left { display: flex; align-items: center; gap: 15px; }
+.header-left h3 { font-size: 18px; }
+.header-left span { font-size: 14px; color: #666; }
+.header-logo { width: 40px; }
+.logout-btn {
+  background: #ff5b5b; color: white; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; transition: 0.2s;
+}
+.logout-btn:hover { background: #e44b4b; }
+
+/* PANEL */
+.panel { padding: 30px; }
+.panel-top { display: flex; justify-content: space-between; margin-bottom: 20px; }
+
+/* BUSCADOR */
+.buscador { width: 300px; padding: 10px; border-radius: 8px; border: 1px solid #ccc; }
+
+/* SELECT ASIGNATURAS */
+.asignaturas-select { padding: 10px; border-radius: 8px; border: 1px solid #ccc; background-color: white; }
+
+/* TABLA */
+.tabla { width: 100%; background: white; border-collapse: collapse; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.tabla th, .tabla td { padding: 12px; border-bottom: 1px solid #eee; text-align: left; }
+.nota-input { width: 60px; padding: 5px; border-radius: 6px; border: 1px solid #ccc; text-align: center; }
+.tabla tr:hover { background-color: #f0f4ff; }

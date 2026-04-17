@@ -1,0 +1,37 @@
+/* Fondo general de la tabla */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #C6221B;
+    -fx-font-family: "Verdana";
+    -fx-font-size: 11px; 
+}
+
+/* Cada celda del encabezado */
+.table-view .column-header {
+    -fx-background-color: #FF2E23;
+    -fx-border-color: #C6221B;
+}
+
+/* Línea entre encabezado y contenido */
+.table-view .column-header-background {
+    -fx-border-color: #C6221B;
+    -fx-border-width: 0 0 2 0;
+}
+
+/* Texto del encabezado */
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Celdas normales */
+.table-view .table-cell {
+    -fx-background-color: white;
+    -fx-border-color: #C6221B;
+    -fx-border-width: 0 1 1 0;
+}
+
+/* Filas */
+.table-row-cell {
+    -fx-background-color: white;
+}

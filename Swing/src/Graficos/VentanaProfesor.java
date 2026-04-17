@@ -222,6 +222,7 @@ public class VentanaProfesor extends JFrame implements ActionListener, FocusList
 			        String usuario = modelo.getValueAt(i, 0).toString();
 			        Object notaObj = modelo.getValueAt(i, 2);
 
+			        //Comprobamos que es distinto de null. Si es asi convierte String, sino guarda vacío.
 			        String nota = (notaObj != null) ? notaObj.toString() : "";
 
 			        gbd.actualizarNota(usuario, idMateria, nota);

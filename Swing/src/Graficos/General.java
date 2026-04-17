@@ -185,6 +185,7 @@ public class General extends JFrame implements ActionListener, ChangeListener, M
 		}
 	}	
 	
+	//Eventos del ratón
 	public void addMouseListener(ActionEvent e) {
 		
 	}
@@ -239,6 +240,7 @@ public class General extends JFrame implements ActionListener, ChangeListener, M
 	}
 
 
+	//Cambios en el estado de un elemento
 	@Override
 	public void stateChanged(ChangeEvent e) {
 		if (!slider.getValueIsAdjusting()) {
@@ -248,6 +250,7 @@ public class General extends JFrame implements ActionListener, ChangeListener, M
 	}
 
 
+	//Cambios de propiedad de un elemento
 	@Override
 	public void propertyChange(PropertyChangeEvent evt) {
 		Date fechaSeleccionada = calendar.getDate();

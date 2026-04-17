@@ -58,11 +58,13 @@ public class Logeo extends JFrame implements ActionListener{
 	 * Create the frame.
 	 */
 	public Logeo() {
+		setResizable(false);
 		setTitle("VENTANA LOGEO");
 		setIconImage(Toolkit.getDefaultToolkit().getImage(Logeo.class.getResource("/Imagenes/logo.png")));
 		gbd = new GestionBD();
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setBounds(100, 100, 450, 285);
+		setLocationRelativeTo(null);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
