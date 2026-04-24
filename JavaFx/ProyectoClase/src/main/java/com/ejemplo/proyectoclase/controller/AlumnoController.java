@@ -55,7 +55,7 @@ public class AlumnoController {
         colAsignatura.setCellValueFactory(new PropertyValueFactory<>("asignatura"));
         colNota.setCellValueFactory(new PropertyValueFactory<>("nota"));
 
-        // 🔥 IMPORTANTE: vincular una sola vez
+        // IMPORTANTE: vincular una sola vez
         tablaNotasAlum.setItems(listaNotas);
 
         // filtro combo
@@ -111,7 +111,7 @@ public class AlumnoController {
         List<NotaTabla> notas =
                 GestionBD.obtenerNotasAlumno(sesion.getIdUsuario());
 
-        // 🔥 USAR OBSERVABLE LIST (NO setItems/setAll directo)
+        // USAR OBSERVABLE LIST (NO setItems/setAll directo)
         listaNotas.setAll(notas);
     }
 
